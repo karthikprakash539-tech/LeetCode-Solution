@@ -3,8 +3,8 @@ class Solution:
         while num>=10:
             c=0
             while num>0:
-                n=num%10
-                c+=n
+                d=num%10
+                c+=d
                 num//=10
             num=c
         return num
