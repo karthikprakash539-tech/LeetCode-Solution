@@ -3,9 +3,6 @@ class Solution:
         res=[]
         n=0
         for i in nums:
-            n=n*2+i
-            if n%5==0:
-                res.append(True)
-            else:
-                res.append(False)
+            n=(n*2+i)%5
+            res.append(n==0)
         return res
